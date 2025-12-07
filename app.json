@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "CampusApp",
+    "slug": "CampusApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "campusapp",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.campusapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      },
+      "package": "com.campusapp"
+    },
+    "plugins": [
+      "expo-splash-screen"
+    ]
+  }
+}
